@@ -1,0 +1,197 @@
+WBBSE MADHYAMIK EXAMINATION 2026
+CLASS X – MATHEMATICS
+ENGLISH VERSION
+Full Marks: 90
+Time: Three Hours Fifteen Minutes
+(First fifteen minutes for reading the question paper only)
+
+Instructions:
+The answers of Question Nos. 1, 2, 3 and 4 are to be written at the beginning of the answer-script mentioning the question numbers in serial order. Necessary calculation and drawing must be given on the right-hand side by drawing margins on the first few pages of the answer-script. Tables and calculators of any type are not allowed. Approximate value of π may be taken as 22/7, if necessary. Graph paper will be supplied with the question paper. Arithmetic problems may be solved by algebraic method.
+
+Alternative Question No. 11 is given for Sightless Candidates on Page No. 16.
+
+1. Choose the correct option in each case from the following questions:                         1×6=6
+
+(i) If a principal becomes double in 10 years, the rate of simple interest per annum is
+(a) 5%        (b) 10%        (c) 15%        (d) 20%
+
+(ii) Condition of two roots of a quadratic equation ax² + bx + c = 0 (a > 0) to be equal in magnitude but opposite in sign:
+(a) b = 0, c = 0
+(b) b = 0, c > 0
+(c) b ≠ 0, c < 0
+(d) b > 0, c = 0
+
+(iii) If average of 6, 7, x, y, 16 be 9, then
+(a) x + y = 21
+(b) x + y = 16
+(c) x − y = 21
+(d) x − y = 19
+
+(iv) Arc of length 121 cm of a circle makes 77° angle at the centre of the circle; then the radius of the circle will be
+(a) 110 cm        (b) 100 cm        (c) 90 cm        (d) 70 cm
+
+(v) Length of a side of a cube be a unit and length of the diagonal be d unit; then the relation of a and d will be
+(a) √2 a = d
+(b) √3 a = d
+(c) a = √3 d
+(d) a = √2 d
+
+(vi) ABCD be a cyclic quadrilateral whose centre is O. BC is extended up to E. If ∠DCE = 96°, then the value of ∠BOD will be
+(a) 42°        (b) 84°        (c) 142°        (d) 168°
+
+
+2. Fill up the blanks (any five):                                                        1×5=5
+
+(i) If the ratio of principal and yearly amount be 8:9, then yearly rate of interest is ______.
+(ii) Conjugate surd of (√3 − 5) is ______.
+(iii) Two tangents at the end point of a diameter of a circle are mutually ______.
+(iv) If x = a sec θ and y = b cot θ, then x²/a² − b²/y² = ______.
+(v) The radius of a solid hemisphere is 3r unit, the area of total surface is ______.
+(vi) The frequency of 1, 2, 3, 4, 5 are respectively 1, 2, 3, 4, f and their arithmetic mean is 4; then value of f is ______.
+
+
+3. Write True or False (any five):                                                        1×5=5
+
+(i) sin² θ = (sin θ)², 0° < θ < 90°.
+(ii) The length of a side of a largest cube of 4√2 cm inscribed in a sphere of radius 4 cm.
+(iii) The angle in the segment of a circle which is greater than semicircle is an obtuse angle.
+(iv) If the arithmetic mean of x − 3, x − 1, 7, x, 2x − 1, 3x − 5 be 7.5, then their median will be 3.
+(v) If x ∝ 1/y, then (xy)¹⁰ is a constant.
+(vi) In a business, the ratio of capital of Raju and Asif is 5:4. If Raju got Rs. 80 of total profit, then Asif got Rs. 100.
+
+
+4. Answer any ten questions:                                                            2×10=20
+
+(i) A and B started a business by investing Rs. 15,000 and Rs. 45,000 respectively. After 6 months B got a profit of Rs. 3,030; what is the profit of A?
+
+(ii) In a triangle ABC, a straight line parallel to BC intersects AB and AC respectively at P and Q. If AP = 4 cm, QC = 9 cm and PB = AQ, then find the value of PB.
+
+(iii) Two chords AB and CD are equidistant from the centre of a circle O. If ∠AOB = 60° and CD = 6 cm, find the radius of the circle.
+
+(iv) If tan θ + cot θ = 2 then find the value of tan⁷ θ + cot⁷ θ.
+
+(v) If x and y are positive real numbers then sec θ = x/y is correct or not? Give answer with reason.
+
+(vi) For two right circular cylinders, if ratio of their heights be 1:2 and ratio of the circumference of the base 3:4 then find the ratio of their volume.
+
+(vii) Arithmetic mean of x₁, x₂, …… xₙ is x̄. Prove that
+Σ(i=1 to n)(xᵢ − x̄)² = Σ(i=1 to n)xᵢ² − n x̄².
+
+(viii) If the rate of interest increases from 5.5% to 6% then the yearly interest increased by Rs. 49.50. Find the capital.
+
+(ix) If the sum of the roots of the equation x² − 4x = K(x − 1) − 5 is 7 then find the value of K.
+
+(x) If (a + b) : √ab = 2 : 1 then find a : b.
+
+(xi) If the radius of a sphere be increased by 50% find the percentage increase of the volume.
+
+(xii) ABCD be a cyclic quadrilateral. If AD = AB, ∠DAC = 60° and ∠BDC = 50° then find the ∠ACD.
+
+
+5. Answer any one question:                                                               5
+
+(i) If the rate of compound interest be 4% in the 1st year and 5% in the 2nd year, then find the interest of Rs. 25,000 for two years.
+
+(ii) Three friends invest Rs. 4,800, Rs. 6,600 and Rs. 9,600 respectively in a business. 1st person received 1/8th of the profit as salary for looking after the business and the remaining profit was distributed among them in the ratio of their capitals. If after one year 1st person received Rs. 780, find the amount received by other two.
+
+
+6. Answer any one question:                                                               3
+
+(i) Solve: b(c − a)x² + c(a − b)x + a(b − c) = 0.
+
+(ii) Digit in the ten’s place of a two digit number is less by 3 than the digit in the unit place. Product of the digits is less than the number by 15. Find the number.
+
+
+7. Answer any one question:                                                               3
+
+(i) If (x³ + y³) ∝ (x³ − y³), then prove that (x² + y²) ∝ xy.
+
+(ii) If x(2 − √3) = y(2 + √3) = 1, then find the value of 3x² − 5xy + 3y².
+
+
+8. Answer any one question:                                                               3
+
+(i) If
+(a + b − c)/(a + b) = (b + c − a)/(b + c) = (c + a − b)/(c + a)
+and a + b + c ≠ 0, then prove that a = b = c.
+
+(ii) If x = 8ab/(a + b), then find the value of
+(x + 4a)/(x − 4a) + (x + 4b)/(x − 4b).
+
+
+9. Answer any one question:                                                               5
+
+(i) Prove that the front angle formed at the centre of a circle by an arc is double of the angle formed by the same arc at any point of the circle.
+
+(ii) If two circles touch each other, prove that the point of contact lies on the line joining the centre of two circles.
+
+
+10. Answer any one question:                                                              3
+
+(i) In the isosceles triangle ABC, ∠B is a right angle. Bisector of the ∠BAC intersects BC at D. Prove that CD² = 2BD².
+
+(ii) O is a point inside a rectangle ABCD. Prove that OA² + OC² = OD² + OB².
+
+
+11. Answer any one question:                                                              5
+
+(i) In ΔABC the base BC = 6 cm, ∠ABC = 60° and AB = 8 cm. Draw the circumcircle of the triangle.
+
+(ii) Construct a square of equal area of an equilateral triangle of side 6 cm.
+
+
+12. Answer any two questions:                                                             3×2=6
+
+(i) If the ratio of three angles of a triangle is 2:3:4 then determine the circular value of the greatest angle.
+
+(ii) If tan θ = 4/3, find the value of sin θ + cos θ.
+
+(iii) If A and B are two complementary angles then prove that
+(sin A + cos B)² = 1 + 2 sin A sin B.
+
+
+13. Answer any one question:                                                              5
+
+(i) From the roof of the building the angle of depression of the top and foot of a lamp post are 30° and θ° respectively. If the ratio of the height of the building and the height of the lamp post be 3:2, then find the value of θ.
+
+(ii) From the foot of a Tilla the angle of elevation of its top is 45°. By moving 100 m towards the Tilla along a slope of 30°, the angle of elevation of the top becomes 60°. Find the height of the Tilla.
+
+
+14. Answer any two questions:                                                             4×2=8
+
+(i) The ratio of the length, breadth and height of a solid rectangular parallelepiped is 4:3:2 and area of the whole surface is 468 sq. cm. Find the volume of the parallelepiped.
+
+(ii) The internal and external radius of a hollow cylinder of height 20 cm are 4 cm and 5 cm respectively. By melting this cylinder a solid cone of height equal to one third height of the cylinder is formed. Find the diameter of the base of the cone.
+
+(iii) A hemispherical bowl of internal radius 9 cm is full of water. How many cylindrical bottles of diameter 3 cm and height 4 cm are required to fill this water?
+
+
+15. Answer any two questions:                                                             4×2=8
+
+(i) Find the arithmetic mean of the following distribution:
+
+Class:       5–14   15–24   25–34   35–44   45–54   55–64
+Frequency:    3      6      18      20      10       3
+
+(ii) Making cumulative frequency (greater than type) distribution table of given data, draw ogive on graph paper:
+
+Class:       100–120   120–140   140–160   160–180   180–200
+Frequency:      8        14        10        12         4
+
+(iii) Find the mode of the following frequency distribution:
+
+Marks obtained:       less than 10   less than 20   less than 30   less than 40   less than 50   less than 60
+Number of Students:        8              15             29             42             60             70
+
+
+ALTERNATIVE QUESTION FOR SIGHTLESS CANDIDATES
+
+11. Answer any one question:                                                              5
+
+(i) Describe the process of drawing circumcircle of a triangle.
+
+(ii) Describe the process of drawing a square of equal area of an equilateral triangle.
+
+
+Transcription note:
+This is an OCR-assisted transcription of the English-version pages (printed pages 9–16) of the uploaded bilingual question paper. Please proofread mathematical symbols, fractions, and wording against the original PDF before formal publication. In particular, the scan contains faint marks and some ambiguous symbols in Questions 2, 3, 4, 7, 8, 9, 13 and the frequency tables. The paper's printed page 16 contains the alternative Question 11 for sightless candidates.

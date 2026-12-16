@@ -122,3 +122,29 @@ GEOGRAPHY IMAGE UPDATE (December 2026)
 - Map Pointing includes enlarged India locator, India physical-features, world continents/oceans and blank practice-grid images.
 - Geography images are stored in the assets folder and work offline; no external image URLs are required.
 - India locator maps are for learning major features and are not intended to show state boundaries.
+
+
+WBBSE CLASS X SYLLABUS UPDATE (9 December 2026)
+- Added a Board Syllabus area to Latest Notices.
+- Added WBBSE Class X Combined Syllabus PDF, including the prescribed textbook/author list, Bengali, Hindi and Urdu first-language syllabus breakdowns, and common-subject syllabus overview.
+- The PDF is based on the Class X information supplied for this website project; it is not independently verified against a current official board circular.
+- PDF is stored locally at papers/WBBSE_Class_X_Combined_Syllabus.pdf and works without an external URL.
+
+\nWBCHSE CLASS XI–XII SYLLABUS UPDATE (9 December 2026)
+- Enabled WBCHSE in Latest Notices > Board & Class Syllabus.
+- WBCHSE Class XI and Class XII are selectable.
+- A Semester dropdown appears when WBCHSE is selected.
+- Added combined syllabus PDFs for Class XI Semester I and II and Class XII Semester III and IV.
+- Each PDF preserves the chapter titles, authors, subject codes, streams and marks details supplied for this ASA website project.
+- Where the supplied syllabus contained only a broad topic summary or omitted chapter details, the PDF identifies that limitation instead of inventing content.
+- PDFs are stored locally in papers/ and mirrored in asa_work/papers/.
+
+
+CISCE CLASSES I–X SYLLABUS UPDATE (11 December 2026)
+- Enabled CISCE (ICSE / ISC) in Latest Notices > Board & Class Syllabus.
+- Added Class I–X selection and View / Download links for ten combined syllabus PDFs.
+- Each PDF contains the commonly used textbook references and authors/publishers supplied for this ASA project, plus the supplied core syllabus overview.
+- Classes I–VIII include a clear note that CISCE schools have textbook autonomy and prescribed books vary by school.
+- Classes IX–X include the supplied subject groupings and assessment pattern summaries.
+- The documents are compiled from information supplied for this website project; they are not official CISCE circulars or independently verified prescriptions.
+- PDFs are stored locally in papers/ and mirrored in asa_work/papers/.
