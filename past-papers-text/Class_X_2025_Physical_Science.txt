@@ -1,0 +1,307 @@
+WBBSE Madhyamik Examination – 2025
+
+Subject: Physical Science (English Translation)
+
+Time: 3 Hours 15 Minutes
+Full Marks: 90 – Regular Candidates; 100 – External Candidates
+
+Special credit will be given for answers that are brief and to the point. Marks will be deducted for spelling mistakes, untidiness and bad handwriting.
+
+Group A
+
+1. Choose the correct answer from the four alternatives given below each question.
+1 × 15 = 15
+
+1.1 The coefficient of thermal conductivity depends on —
+
+(a) The temperature difference between the two ends of the conductor
+(b) The nature of the material of the conductor
+(c) The length of the conductor
+(d) The cross-sectional area of the conductor
+
+1.2 Which of the following quantities remains unchanged during refraction of light?
+
+(a) Velocity
+(b) Amplitude
+(c) Frequency
+(d) Wavelength
+
+1.3 Which type of mirror forms a virtual, diminished and erect image?
+
+(a) Plane mirror
+(b) Concave mirror
+(c) Convex mirror
+(d) Parabolic mirror
+
+1.4 Which of the following is a unit of electric potential?
+
+(a) Watt
+(b) Ohm
+(c) Kilowatt-hour
+(d) Volt
+
+1.5 Which of the following radiations has the maximum ionising power?
+
+(a) Alpha rays
+(b) Gamma rays
+(c) Beta rays
+(d) Light rays
+
+1.6 A fuse wire has the following characteristics —
+
+(a) High melting point and low resistance
+(b) Low resistance and high melting point
+(c) Low resistance and low melting point
+(d) High resistance and high melting point
+
+1.7 How many groups are there in the modern long-form periodic table?
+
+(a) 7
+(b) 17
+(c) 15
+(d) 18
+
+1.8 Which of the following compounds does not exist as a separate molecule?
+
+(a) H₂S
+(b) CHCl₃
+(c) NO₂
+(d) NaCl
+
+1.9 Which of the following is a weak acid?
+
+(a) CH₃COOH
+(b) H₂SO₄
+(c) HNO₃
+(d) HCl
+
+1.10 What colour is produced when H₂S gas is passed through potassium dichromate solution acidified with dilute sulphuric acid?
+
+(a) Orange
+(b) Violet
+(c) Green
+(d) Dark blue
+
+1.11 Which of the following is an ore of aluminium?
+
+(a) Haematite
+(b) Bauxite
+(c) Malachite
+(d) Chalcopyrite
+
+1.12 Identify the unsaturated hydrocarbon —
+
+(a) CH₄
+(b) C₂H₆
+(c) C₂H₄
+(d) C₂H₂
+
+1.13 Identify the greenhouse gas —
+
+(a) Oxygen
+(b) Hydrogen
+(c) Water vapour
+(d) Nitrogen
+
+1.14 What is the volume of 22 g of CO₂ at S.T.P.? [C = 12, O = 16]
+
+(a) 22.4 litres
+(b) 11.2 litres
+(c) 2.24 litres
+(d) 1.12 litres
+
+1.15 When 10 g of calcium carbonate is strongly heated, how many grams of calcium oxide will be obtained, assuming that all the calcium carbonate is completely decomposed? [Ca = 40, C = 12, O = 16]
+
+(a) 4.4 g
+(b) 5.6 g
+(c) 10 g
+(d) 100 g
+
+Group B
+
+2. Answer the following questions. (Pay attention to the alternative questions.)
+
+2.1 How many molecules are present in 16 g of oxygen gas at S.T.P.?
+
+2.2 State whether the following statement is true or false:
+
+If the coefficient of linear expansion of iron is \\(1.2\times10^{-5}/°C\\), then its coefficient of volume expansion will be \\(3.6\times10^{-5}/°C\\).
+
+OR
+
+\\(Wm^{-1}K^{-1}\\) is the unit of which physical quantity?
+
+2.3 Which type of lens is used as a magnifying glass?
+
+2.4 For which value of the angle of incidence is Snell's law not applicable during refraction of light?
+
+2.5 What is used in place of a fuse wire in modern electric circuits?
+
+2.6 What is the resistance of a 220 V, 100 W bulb?
+
+2.7 Write the S.I. unit of radioactivity.
+
+OR
+
+If a β-particle is emitted from \\(\\,^{235}\_{92}U\\), what change will occur in its atomic number?
+
+2.8 Match the items in Column A with the appropriate items in Column B.
+
+| Column A                                                                | Column B |
+| ----------------------------------------------------------------------- | -------- |
+| 2.8.1 Metal present in German silver                                    | (a) Li   |
+| 2.8.2 Element present in uranium ore                                    | (b) Zn   |
+| 2.8.3 Metal extracted from calamine                                     | (c) Pu   |
+| 2.8.4 Alkali metal belonging to the second period of the periodic table | (d) Ni   |
+
+2.9 State whether the following statement is true or false:
+
+Electrolysis always takes place through oxidation and reduction.
+
+2.10 Which gas is produced at the cathode during the electrolysis of water acidified with an acid?
+
+OR
+
+Which of the following are electrolytes: aqueous sugar solution, ethanol and acetic acid?
+
+2.11 What happens when an iron spoon is dipped into copper sulphate solution acidified with an acid?
+
+2.12 Which metal is used as a catalyst in the Haber process for the preparation of ammonia?
+
+OR
+
+Complete the following reaction:
+
+\\[ CaC_2+N_2\rightarrow \ldots \\]
+
+2.13 Which metal is extracted by the thermite process?
+
+2.14 Write the IUPAC name of the following organic compound:
+
+\\[ CH_3-CH(Br)-CH_3 \\]
+
+OR
+
+Give an example of positional isomerism.
+
+2.15 Name the monomer of the polymer used to provide a non-stick synthetic coating on a cooking utensil.
+
+2.16 In which layer of the atmosphere do storms and rainfall occur?
+
+OR
+
+In which unit is the thickness of the ozone layer expressed?
+
+2.17 Name the greenhouse gas released from refrigerators.
+
+2.18 State whether the following statement is true or false:
+
+According to Charles' law, the volume of any gas becomes infinite at a temperature of \\(-273°C\\).
+
+Group C
+
+3. Answer the following questions. (Pay attention to the alternative questions.)
+
+3.1 A thin wire having a resistance of 4 ohms is bent into a circle. Calculate the resistance along any diameter of the circle.
+
+3.2 Draw the electron-dot structure of calcium oxide.
+[Atomic numbers of Ca and O are 20 and 8 respectively.]
+
+OR
+
+Explain why the melting point of sodium chloride is much higher than that of sugar.
+
+3.3 Identify the ionic and covalent compounds from the following:
+
+LiH, NH₃, KCl, C₂H₆
+
+3.4 What happens when dry ammonia gas is passed over heated sodium? Write the balanced chemical equation.
+
+3.5 Name two alloys that contain carbon. Write one use of each alloy.
+
+OR
+
+Explain the difference between minerals and ores.
+
+3.6 How can the following conversion be carried out?
+
+\\[ CH_2=CH_2\longrightarrow CH_3-CH_3 \\]
+
+OR
+
+Name two biodegradable polymers.
+
+3.7 Explain why the ozone layer is called the natural sunscreen of the Earth.
+
+OR
+
+How are global warming and the greenhouse effect related?
+
+3.8 A fixed quantity of gas has a volume of 200 c.c. at a pressure of 76 cm of mercury and a temperature of 27°C. If its pressure is changed to 38 cm of mercury and its temperature to 127°C, determine its new volume.
+
+OR
+
+Calculate the volume of 14 g of nitrogen gas at a temperature of 227°C and a pressure of 83.14 cm of mercury.
+
+\\[ R=8.314\ \text{J mol}^{-1}K^{-1} \\]
+
+3.9 Explain the image formation by a concave lens with the help of a suitable ray diagram.
+
+OR
+
+Why does the sky appear blue? Explain with a diagram.
+
+Group D
+
+4. Answer the following questions. (Pay attention to the alternative questions.)
+
+4.1 Prove that when a ray of light is incident on a rectangular glass slab, the emergent ray is parallel to the incident ray.
+
+OR
+
+A prism has a refractive index \\(\mu\\) and an angle of refraction \\(A\\). A ray of light is incident normally on one of the refracting surfaces of the prism. If the angle of deviation is \\(D\\), establish the relationship between \\(\mu\\), \\(A\\) and \\(D\\).
+
+4.2 What is hypermetropia? Which type of lens is used to correct this defect of vision?
+
+4.3 Three resistors, each of 20 ohms, are connected in series. This combination is connected in parallel with a 30-ohm resistor. Calculate the equivalent resistance of the final combination.
+
+OR
+
+Three identical resistors are connected in series and a source of electromotive force is connected across their ends. The power consumed is 10 W. If the three resistors are connected in parallel and the same electromotive force is applied, how much power will be consumed?
+
+4.4 State Lenz's law. Give reasons to show that Lenz's law obeys the law of conservation of energy.
+
+4.5 What is meant by mass defect? Calculate the mass defect of a helium nucleus \\((^4_2He)\\), if the masses of a proton, neutron and helium nucleus are respectively 1.00728, 1.00867 and 4.0015 amu.
+
+4.6 Write the modern periodic table. Discuss the trend in atomic radius of elements belonging to Groups 1 and 2, and Groups 13 to 18.
+
+OR
+
+Explain the position of hydrogen in the modern periodic table. In which groups of the periodic table are solid, liquid and gaseous elements found?
+
+4.7 During the electroplating of a brass spoon with nickel, which substances are used as the cathode, anode and electrolyte?
+
+4.8 What happens when hydrogen sulphide gas is passed through an aqueous solution of lead nitrate? Write the balanced chemical equation.
+
+4.9 Write the structural formulae of 1,2-dibromoethane and 1,1,2,2-tetrabromoethane. Name the organic compound produced when ethyl alcohol is heated with concentrated sulphuric acid.
+
+OR
+
+Write one use of CNG. Discuss one harmful effect each of methanol and ethanol.
+
+4.10 Write the formula of acetone. Show by a simple mathematical calculation that acetone is lighter than methanol.
+
+4.11 One gram of magnesium is burnt in the presence of 0.5 g of oxygen in a container. Which reaction will take place? Calculate the amount of product formed.
+[Mg = 24, O = 16]
+
+OR
+
+How many grams of CaCO₃ must react with excess dilute HCl to produce 66 g of CO₂?
+[Ca = 40, C = 12, O = 16]
+
+4.12 Why are gaps provided between two consecutive rails of a railway track? Write the relationship between the coefficient of linear expansion \\((\alpha)\\), the coefficient of superficial expansion \\((\beta)\\) and the coefficient of volume expansion \\((\gamma)\\).
+
+OR
+
+The length of an iron rod is 20 cm at 10°C. Calculate its length at 110°C.
+[Coefficient of linear expansion of iron \\(=36\times10^{-6}/°C\\)]

@@ -148,3 +148,10 @@ CISCE CLASSES I–X SYLLABUS UPDATE (11 December 2026)
 - Classes IX–X include the supplied subject groupings and assessment pattern summaries.
 - The documents are compiled from information supplied for this website project; they are not official CISCE circulars or independently verified prescriptions.
 - PDFs are stored locally in papers/ and mirrored in asa_work/papers/.
+
+
+2025 CLASS X PAPERS ADDED
+- Bengali (First Language)
+- English (Second Language)
+- Mathematics (English Version only)
+The papers are available in Class X > Subject > 2025 and as text files in past-papers-text/. These are OCR-assisted transcriptions of scanned papers; please proofread unclear characters and mathematical notation against the original PDFs before publication.
