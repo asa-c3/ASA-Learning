@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admission &amp; Fee Structure | ASA CHILD COACHING CENTRE</title>
+<style>
+:root{--p:#32145f;--p2:#5b2a91;--ink:#241638;--muted:#766b83;--line:#ece5f5}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#f5effc,#fff 420px);font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+a{color:inherit;text-decoration:none}.wrap{width:min(900px,calc(100% - 32px));margin:auto}
+header{background:linear-gradient(135deg,#251044,#5c3189);color:white;padding:24px 0}
+.brand{font-weight:850;letter-spacing:.04em}.brand small{display:block;color:#e8dafa;font-weight:400;margin-top:4px}
+main{padding:26px 0 45px}h1{font-size:clamp(26px,4vw,36px);margin:22px 0 8px}.intro{color:#e9def5;font-size:13px;line-height:1.6}
+.back{display:inline-block;border:1px solid #ffffff66;padding:8px 12px;border-radius:9px;font-size:12px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;margin:16px 0;box-shadow:0 6px 20px #3b1a5b08}
+h2{font-size:19px;color:var(--p);margin:0 0 9px}.muted{font-size:13px;color:var(--muted);line-height:1.65}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:13px;margin-top:17px}
+label{display:block;font-size:12px;font-weight:800;margin-bottom:6px}
+select{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;background:white;color:var(--ink);font:inherit}
+#subjects{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.chip{background:#f4eefb;border:1px solid #e9def5;color:#4a286d;border-radius:999px;padding:7px 10px;font-size:12px}
+.note{font-size:12px;color:var(--muted)}.fee{background:#fff8e8;border-left:4px solid #e7bd62;border-radius:9px;padding:14px;line-height:1.6;font-size:14px}
+.btn{display:inline-block;border:0;background:#16834b;color:#fff;padding:12px 17px;border-radius:10px;font-size:14px;font-weight:800;cursor:pointer;margin-top:12px}
+footer{background:#241039;color:#d8cbe7;padding:18px 0;text-align:center;font-size:11px;line-height:1.8}
+</style></head><body>
+<header><div class="wrap"><div class="brand">ASA CHILD COACHING CENTRE<small>Learn today, lead tomorrow</small></div>
+<h1>Admission &amp; Fee Structure</h1><p class="intro">Explore board-wise classes and subjects, then contact us directly for admission and fee details.</p>
+<a class="back" href="index.html">← Back to Home</a></div></header>
+<main class="wrap">
+<section class="panel"><h2>Board-wise Classes &amp; Subjects</h2>
+<p class="muted">Select your board and class to view the relevant learning areas. Subject combinations may vary according to the school and board.</p>
+<div class="fields">
+<div><label for="board">Select Board</label><select id="board"><option value="">Choose board</option><option>WBBSE</option><option>WBCHSE</option><option>CBSE</option><option>CISCE</option></select></div>
+<div><label for="className">Select Class</label><select id="className" disabled><option value="">Choose class</option></select></div>
+<div id="semesterBox" hidden><label for="semester">Semester</label><select id="semester"><option>Semester I</option><option>Semester II</option><option>Semester III</option><option>Semester IV</option></select></div>
+<div id="streamBox" hidden><label for="stream">Stream</label><select id="stream"><option>Science</option><option>Commerce</option><option>Arts</option></select></div>
+</div><h3>Subjects / Learning Areas</h3><div id="subjects"><span class="note">Select a board and class to view subjects.</span></div>
+<p class="note">These are indicative subject areas. Final choices depend on the board, school and approved subject combinations.</p>
+</section>
+<section class="panel"><h2>Fee Structure &amp; Enquiry</h2>
+<div class="fee"><strong>For current admission fees, monthly tuition fees and subject-wise fee details, please contact ASA CHILD COACHING CENTRE directly on WhatsApp.</strong><br>No fee amounts are published here. Our team will share the applicable details for your selected class.</div>
+<button class="btn" id="whatsapp">Enquire on WhatsApp</button><p class="note">WhatsApp: 9163772876</p>
+</section></main><footer><div class="wrap">15 Harin Bari 1st Lane, Kolkata-700073, Near Md Jan High School.<br>ASA CHILD COACHING CENTRE</div></footer>
+<script>
+const board=document.getElementById('board'), cls=document.getElementById('className'), subjects=document.getElementById('subjects');
+const semBox=document.getElementById('semesterBox'),streamBox=document.getElementById('streamBox');
+const sets={
+ WBBSE:{primary:['Bengali','English','Mathematics','Environmental Studies','General Knowledge','Health & Physical Education'],middle:['Bengali','English','Hindi (where applicable)','Mathematics','Science','History','Geography','Computer'],secondary:['Bengali','English','Hindi (where applicable)','Mathematics','Physical Science','Life Science','History','Geography','Computer']},
+ CBSE:{primary:['English','Second Language','Mathematics','Environmental Studies','General Knowledge','Computer'],middle:['English','Second Language','Mathematics','Science','Social Science','Computer'],secondary:['English','Second Language','Mathematics','Science','Social Science','Computer / Skill Subject']},
+ CISCE:{primary:['English','Second Language','Mathematics','Environmental Studies','General Knowledge','Computer Studies'],middle:['English','Second Language','Mathematics','Science','History & Civics','Geography','Computer Studies'],secondary:['English','Second Language','Mathematics','Physics','Chemistry','Biology','History & Civics','Geography','Computer Studies']}
+};
+const wbStreams={
+ Science:['Bengali / English','Physics','Chemistry','Mathematics / Biology','Computer Science / other elective'],
+ Commerce:['Bengali / English','Accountancy','Business Studies','Economics','Other approved elective'],
+ Arts:['Bengali / English','History','Political Science','Geography','Education / Economics / other elective']
+};
+function fillClasses(){
+ const b=board.value;cls.innerHTML='<option value="">Choose class</option>';cls.disabled=!b;
+ let arr=[];
+ if(b==='WBBSE'||b==='CISCE')arr=Array.from({length:10},(_,i)=>'Class '+(i+1));
+ if(b==='CBSE')arr=Array.from({length:12},(_,i)=>'Class '+(i+1));
+ if(b==='WBCHSE')arr=['Class XI','Class XII'];
+ if(b==='CISCE')arr.push('Class XI (ISC)','Class XII (ISC)');
+ arr.forEach(x=>{let o=document.createElement('option');o.value=x;o.textContent=x;cls.appendChild(o)});
+}
+function update(){
+ let b=board.value,c=cls.value,list=[];subjects.innerHTML='';
+ semBox.hidden=!(b==='WBCHSE'&&c);streamBox.hidden=!(b==='WBCHSE'&&c);
+ if(!b||!c){subjects.innerHTML='<span class="note">Select a board and class to view subjects.</span>';return}
+ if(b==='WBCHSE')list=wbStreams[document.getElementById('stream').value];
+ else if(b==='CISCE'&&c.includes('ISC'))list=['English','Elective 1','Elective 2','Elective 3','Elective 4 (as applicable)'];
+ else {
+  let n=parseInt(c.replace('Class ',''),10);
+  let group=n<=4?'primary':n<=7?'middle':'secondary';
+  list=sets[b][group];
+ }
+ list.forEach(s=>{let el=document.createElement('span');el.className='chip';el.textContent=s;subjects.appendChild(el)});
+}
+board.addEventListener('change',()=>{fillClasses();update()});cls.addEventListener('change',update);
+document.getElementById('stream').addEventListener('change',update);
+document.getElementById('whatsapp').addEventListener('click',()=>{
+ const b=board.value||'Not selected',c=cls.value||'Not selected';
+ let msg=`Hello ASA CHILD COACHING CENTRE, I would like to enquire about admission and fee details. Board: ${b}. Class: ${c}.`;
+ if(b==='WBCHSE'&&c!=='Not selected')msg+=` ${document.getElementById('semester').value}; Stream: ${document.getElementById('stream').value}.`;
+ window.open('https://wa.me/919163772876?text='+encodeURIComponent(msg),'_blank','noopener');
+});
+</script></body></html>
